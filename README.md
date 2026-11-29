@@ -1,55 +1,100 @@
-<h1 align="center">Hi, I'm Ardi Herdiana 👋</h1>
-<p align="center">
-  <b>Full-stack Web & Mobile Developer</b><br/>
-  Informatics Student · Universitas Horizon Indonesia
-</p>
+<!-- Header animasi -->
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/ardiherdiana"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/_ardiherdiana"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="mailto:ardiherdiana90@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=220&section=header&text=Ardi%20Herdiana&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Enthusiast&descAlignY=58&descSize=20" width="100%" alt="header"/>
 
----
+<a href="https://github.com/ardiherdiana">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F5A0&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ardi+Herdiana+%F0%9F%91%8B;Full-Stack+Developer+%7C+Next.js+%2B+Go+%2B+Laravel;Building+information+systems+people+use+daily;Informatics+Student+%40+Horizon+University+Indonesia;Exploring+AI+Agents+%26+Claude+Code+%F0%9F%A4%96" alt="Typing SVG" />
+</a>
 
-### 🚀 About Me
-- 🎓 Informatics student at **Universitas Horizon Indonesia**
-- 💻 Focused on **Fullstack Web** and **Mobile Development**
-- 🌱 Actively exploring modern frameworks: React, Next.js, and Flutter
-- 🤖 Interested in building workflows with AI Agents
-- ✉️ Reach me at: **ardiherdiana90@gmail.com**
+<br/>
 
----
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
 
-### 🛠️ Tech Stack
+<br/><br/>
 
-**Frontend Web**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+<a href="https://ardiherdiana.com"><img src="https://img.shields.io/badge/Portfolio-ardiherdiana.com-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/ardiherdiana"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/_ardiherdiana"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="mailto:ardiherdiana90@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-**Frontend Mobile**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+<br/>
 
-**Backend**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+<img src="https://komarev.com/ghpvc/?username=ardiherdiana&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views"/>
 
-**DBMS**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Tools & AI**
-![Claude Code](https://img.shields.io/badge/Claude_Code-cc785c?style=for-the-badge&logo=anthropic&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+</div>
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ardiherdiana&theme=default&hide_border=true" alt="GitHub Streak"/>
-</p>
+## 🚀 About Me
+
+- 🎓 Informatics student at **Horizon University Indonesia** (2023 – 2027)
+- 💻 **Full-Stack Developer** yang membangun sistem informasi untuk organisasi, dari memahami kebutuhan user sampai sistemnya dipakai tiap hari
+- 👨‍💻 Capstone Team Lead · AI Full-Stack Developer @ **Asah led by Dicoding**
+- 🌱 Lagi eksplor: **AI Agents**, **Claude Code**, dan **Go**
+- 📫 Reach me: [ardiherdiana90@gmail.com](mailto:ardiherdiana90@gmail.com)
 
 ---
 
-<p align="center"><i>"Building the future with code."</i></p>
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 🌐 Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&perline=8" alt="frontend"/>
+
+### ⚙️ Backend
+<img src="https://skillicons.dev/icons?i=go,php,laravel,nodejs,python&perline=8" alt="backend"/>
+
+### 📱 Mobile
+<img src="https://skillicons.dev/icons?i=flutter,dart&perline=8" alt="mobile"/>
+
+### 🗄️ Database
+<img src="https://skillicons.dev/icons?i=mysql,postgres&perline=8" alt="database"/>
+
+### 🧰 Tools & AI
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,docker,linux,vscode&perline=8" alt="tools"/>
+<br/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
+
+</div>
+
+---
+
+## 🔥 Yang Lagi Dikerjakan
+
+| Project | Stack | Deskripsi |
+|---|---|---|
+| 🏫 **Sistem Informasi Sekolah Terpadu** | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) | Absensi guru, SPPD, kelas. 850+ data absensi, 20+ surat terarsip |
+| 🏠 **EstateVerse** | ![Next.js](https://img.shields.io/badge/-Next.js-000?logo=nextdotjs&logoColor=white) | Jual beli rumah dengan tur ruangan 360° dari ponsel |
+| 🏃 **Fitlyindo** | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white) | Prototipe app mobile penghubung pengguna dengan lapangan olahraga |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ardiherdiana&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ardiherdiana&layout=compact&theme=tokyonight&hide_border=true" alt="top langs"/>
+
+<img src="https://streak-stats.demolab.com?user=ardiherdiana&theme=tokyonight&hide_border=true" alt="streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ardiherdiana&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="95%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<i>"Building the future with code."</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=120&section=footer" width="100%" alt="footer"/>
+
+</div>
