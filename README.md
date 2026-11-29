@@ -1,100 +1,107 @@
-<!-- Header animasi -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=220&section=header&text=Ardi%20Herdiana&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Enthusiast&descAlignY=58&descSize=20" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0a,50:2b2108,100:d4af37&height=240&section=header&text=Ardi%20Herdiana&fontSize=64&fontColor=f5e6b3&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Enthusiast&descAlignY=60&descSize=20&descColor=d4af37" width="100%" alt="header"/>
 
 <a href="https://github.com/ardiherdiana">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F5A0&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ardi+Herdiana+%F0%9F%91%8B;Full-Stack+Developer+%7C+Next.js+%2B+Go+%2B+Laravel;Building+information+systems+people+use+daily;Informatics+Student+%40+Horizon+University+Indonesia;Exploring+AI+Agents+%26+Claude+Code+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=D4AF37&center=true&vCenter=true&width=720&height=50&lines=Next.js+%C2%B7+Go+%C2%B7+Laravel;React+%C2%B7+TypeScript+%C2%B7+Tailwind;Flutter+%C2%B7+Dart;MySQL+%C2%B7+PostgreSQL;Claude+Code+%C2%B7+AI+Agents" alt="Typing SVG" />
 </a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
 
 <br/><br/>
 
-<a href="https://ardiherdiana.com"><img src="https://img.shields.io/badge/Portfolio-ardiherdiana.com-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/ardiherdiana"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.instagram.com/_ardiherdiana"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="mailto:ardiherdiana90@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Frontend-React_·_Next.js_·_TypeScript-D4AF37?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Backend-Go_·_Laravel_·_Node.js-D4AF37?style=for-the-badge&labelColor=0a0a0a"/>
+<br/>
+<img src="https://img.shields.io/badge/Mobile-Flutter_·_Dart-D4AF37?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/AI-Claude_Code_·_Agents-D4AF37?style=for-the-badge&labelColor=0a0a0a"/>
+
+</div>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ardiherdiana&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views"/>
+<div align="center">
+
+# ✦ &nbsp;T E C H &nbsp; S T A C K&nbsp; ✦
+
+<sub>Klik icon untuk membuka situs resminya · klik judul kategori untuk buka/tutup</sub>
 
 </div>
 
----
-
-## 🚀 About Me
-
-- 🎓 Informatics student at **Horizon University Indonesia** (2023 – 2027)
-- 💻 **Full-Stack Developer** yang membangun sistem informasi untuk organisasi, dari memahami kebutuhan user sampai sistemnya dipakai tiap hari
-- 👨‍💻 Capstone Team Lead · AI Full-Stack Developer @ **Asah led by Dicoding**
-- 🌱 Lagi eksplor: **AI Agents**, **Claude Code**, dan **Go**
-- 📫 Reach me: [ardiherdiana90@gmail.com](mailto:ardiherdiana90@gmail.com)
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 🌐 Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&perline=8" alt="frontend"/>
-
-### ⚙️ Backend
-<img src="https://skillicons.dev/icons?i=go,php,laravel,nodejs,python&perline=8" alt="backend"/>
-
-### 📱 Mobile
-<img src="https://skillicons.dev/icons?i=flutter,dart&perline=8" alt="mobile"/>
-
-### 🗄️ Database
-<img src="https://skillicons.dev/icons?i=mysql,postgres&perline=8" alt="database"/>
-
-### 🧰 Tools & AI
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,docker,linux,vscode&perline=8" alt="tools"/>
 <br/>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
 
-</div>
-
----
-
-## 🔥 Yang Lagi Dikerjakan
-
-| Project | Stack | Deskripsi |
-|---|---|---|
-| 🏫 **Sistem Informasi Sekolah Terpadu** | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) | Absensi guru, SPPD, kelas. 850+ data absensi, 20+ surat terarsip |
-| 🏠 **EstateVerse** | ![Next.js](https://img.shields.io/badge/-Next.js-000?logo=nextdotjs&logoColor=white) | Jual beli rumah dengan tur ruangan 360° dari ponsel |
-| 🏃 **Fitlyindo** | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white) | Prototipe app mobile penghubung pengguna dengan lapangan olahraga |
-
----
-
-## 📊 GitHub Stats
-
+<details open>
+<summary><b>🌐 &nbsp;Frontend</b></summary>
+<br/>
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ardiherdiana&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ardiherdiana&layout=compact&theme=tokyonight&hide_border=true" alt="top langs"/>
-
-<img src="https://streak-stats.demolab.com?user=ardiherdiana&theme=tokyonight&hide_border=true" alt="streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ardiherdiana&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="95%"/>
+<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" height="56" alt="React" title="React"/></a>
+<a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="56" alt="Next.js" title="Next.js"/></a>
+<a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts&theme=dark" height="56" alt="TypeScript" title="TypeScript"/></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" height="56" alt="JavaScript" title="JavaScript"/></a>
+<a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="56" alt="Tailwind CSS" title="Tailwind CSS"/></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" height="56" alt="HTML" title="HTML"/></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" height="56" alt="CSS" title="CSS"/></a>
+<a href="https://www.figma.com"><img src="https://skillicons.dev/icons?i=figma&theme=dark" height="56" alt="Figma" title="Figma"/></a>
 
 </div>
+</details>
 
----
-
+<details open>
+<summary><b>⚙️ &nbsp;Backend</b></summary>
+<br/>
 <div align="center">
 
-<i>"Building the future with code."</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=120&section=footer" width="100%" alt="footer"/>
+<a href="https://go.dev"><img src="https://skillicons.dev/icons?i=go&theme=dark" height="56" alt="Go" title="Go"/></a>
+<a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php&theme=dark" height="56" alt="PHP" title="PHP"/></a>
+<a href="https://laravel.com"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" height="56" alt="Laravel" title="Laravel"/></a>
+<a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="56" alt="Node.js" title="Node.js"/></a>
+<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="56" alt="Python" title="Python"/></a>
 
 </div>
+</details>
+
+<details open>
+<summary><b>📱 &nbsp;Mobile</b></summary>
+<br/>
+<div align="center">
+
+<a href="https://flutter.dev"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" height="56" alt="Flutter" title="Flutter"/></a>
+<a href="https://dart.dev"><img src="https://skillicons.dev/icons?i=dart&theme=dark" height="56" alt="Dart" title="Dart"/></a>
+
+</div>
+</details>
+
+<details open>
+<summary><b>🗄️ &nbsp;Database</b></summary>
+<br/>
+<div align="center">
+
+<a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="56" alt="MySQL" title="MySQL"/></a>
+<a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="56" alt="PostgreSQL" title="PostgreSQL"/></a>
+
+</div>
+</details>
+
+<details open>
+<summary><b>🧰 &nbsp;Tools &amp; AI</b></summary>
+<br/>
+<div align="center">
+
+<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="56" alt="Git" title="Git"/></a>
+<a href="https://github.com"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="56" alt="GitHub" title="GitHub"/></a>
+<a href="https://www.postman.com"><img src="https://skillicons.dev/icons?i=postman&theme=dark" height="56" alt="Postman" title="Postman"/></a>
+<a href="https://vercel.com"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="56" alt="Vercel" title="Vercel"/></a>
+<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=dark" height="56" alt="Docker" title="Docker"/></a>
+<a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="56" alt="Linux" title="Linux"/></a>
+<a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="56" alt="VS Code" title="VS Code"/></a>
+
+<br/><br/>
+
+<a href="https://claude.com/product/claude-code"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/></a>
+<a href="https://github.com/ardiherdiana"><img src="https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/></a>
+
+</div>
+</details>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,50:2b2108,100:0a0a0a&height=120&section=footer" width="100%" alt="footer"/>
